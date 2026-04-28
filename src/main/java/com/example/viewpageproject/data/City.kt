@@ -9,3 +9,4 @@ data class City(
     @StringRes val nameResourceId: Int,
     @DrawableRes val ImageResorceId: Int
 )
+

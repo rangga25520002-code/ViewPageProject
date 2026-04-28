@@ -1,6 +1,5 @@
 package com.example.viewpageproject.components
 
-import android.annotation.SuppressLint
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -14,11 +13,9 @@ import androidx.compose.ui.*
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.platform.LocalContext
 import com.example.viewpageproject.data.City
+import androidx.compose.ui.res.stringResource
 
-
-@SuppressLint("LocalContextGetResourceValueCall")
 @Composable
 fun CityCard(city: City) {
     Card(
@@ -34,10 +31,9 @@ fun CityCard(city: City) {
                 contentScale = ContentScale.Crop
             )
             Text(
-                text = LocalContext.current.getString(city.nameResourceId),
+                text = stringResource(city.nameResourceId),
                 modifier = Modifier.padding(16.dp),
                 style = MaterialTheme.typography.headlineMedium
-
             )
         }
     }

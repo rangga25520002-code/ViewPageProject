@@ -5,5 +5,15 @@
     <string name="tokyo">Tokyo</string>
     <string name="switzerland">Switzerland</string>
     <string name="singapore">singapore</string>
-    <string name="paris"></string>
+    <string name="paris">Paris</string>
+    <string name="alunalunmalang">Alun-alun Malang</string>
+    <string name="bromo">Gunung Bromo</string>
+    <string name="candinjago">Candi Njago</string>
+    <string name="balekambang">Pantai Balekambang</string>
+    <string name="cobanrondo">Coban Rondo</string>
+    <string name="kampungwanawarni">Kampung Warna-warni</string>
+    <string name="musiumangkut">Museum Angkot</string>
+    <string name="musiumbrawijaya">Museum Brawijaya</string>
+    <string name="sumbermaron">Sumber Maron</string>
+    <string name="tigawarna">Pantai Tiga Warna</string>
 </resources>

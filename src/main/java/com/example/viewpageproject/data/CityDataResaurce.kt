@@ -11,6 +11,8 @@ class CityDataResaurce {
             City( 4, R.string.switzerland, R.drawable.switzerland),
             City( 5, R.string.singapore, R.drawable.singapore),
             City( 6, R.string.paris, R.drawable.paris)
+
         )
     }
+
 }
